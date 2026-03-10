@@ -1,0 +1,9 @@
+-------------instalaciones necesarias------------------------
+
+pip install pyautogui
+pip install pytesseract opencv-python
+pip install pynput
+
+
+.\myenv\Scripts\activate
+
